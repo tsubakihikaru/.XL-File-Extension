@@ -1,0 +1,6 @@
+{
+    "files.associations": {
+        "*.xl": "plaintext"
+    },
+    "files.defaultLanguageId": "plaintext"
+}
